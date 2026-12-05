@@ -1,0 +1,12 @@
+# 知识资产声明 —— running-group-simulator 仓（S4 批量起草 2026-12-06；role/资产为机器草稿，待核）
+schema: pkm/entry/v0
+repo: running-group-simulator
+role: Mirror of the Lost 是一个 **终端驱动** 的 TRPG（桌上角色扮演游戏）中间件引擎。它不替代 G
+owner: SIWPAN
+assets:
+  - path: docs/*.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
